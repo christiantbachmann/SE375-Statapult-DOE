@@ -1,0 +1,3 @@
+"Assumption","Test","Statistic","P_Value","Decision"
+"Normality","Shapiro-Wilk",0.975476444974585,0.661636479309577,"Fail to Reject H0"
+"Equal Variance","Brown-Forsythe",2.33102580239144,0.0576978222330609,"Fail to Reject H0"

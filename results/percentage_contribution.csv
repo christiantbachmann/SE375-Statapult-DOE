@@ -1,0 +1,9 @@
+"Effect","Description","Sum_of_Squares","Percent_Contribution"
+"B","Stop Angle",15931.125,76.3954492051694
+"C","Arm Angle",1352,6.48332414223032
+"Error","Residual Error",1229.5,5.89589277579303
+"A","Hook Position",1176.125,5.63994053755964
+"AB","Hook x Stop",480.5,2.30416956386218
+"BC","Stop x Arm",406.125,1.94751480566811
+"ABC","Hook x Stop x Arm",242,1.16047665859448
+"AC","Hook x Arm",36.125,0.173232311122833

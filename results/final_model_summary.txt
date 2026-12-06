@@ -1,0 +1,28 @@
+
+Call:
+lm(formula = sqrt(Distance) ~ A * B * C + Replicate, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.59638 -0.18625  0.01022  0.18417  0.53603 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  7.63256    0.12820  59.534  < 2e-16 ***
+A           -0.34144    0.06410  -5.327 2.78e-05 ***
+B           -1.38844    0.06410 -21.660 7.57e-16 ***
+C            0.37763    0.06410   5.891 7.57e-06 ***
+Replicate2   0.63392    0.18131   3.496  0.00215 ** 
+Replicate3   0.28043    0.18131   1.547  0.13687    
+Replicate4   0.36069    0.18131   1.989  0.05984 .  
+A:B          0.17674    0.06410   2.757  0.01181 *  
+A:C         -0.02003    0.06410  -0.312  0.75776    
+B:C         -0.14968    0.06410  -2.335  0.02954 *  
+A:B:C        0.15228    0.06410   2.376  0.02712 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.3626 on 21 degrees of freedom
+Multiple R-squared:  0.9641,	Adjusted R-squared:  0.947 
+F-statistic: 56.34 on 10 and 21 DF,  p-value: 6.977e-13
+

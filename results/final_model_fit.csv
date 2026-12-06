@@ -1,0 +1,2 @@
+"Model","Observations","Parameters","Model_DF","Error_DF","R_Squared","Adjusted_R_Squared","Residual_SD","MSE","SSE","SST","Overall_F","Overall_P"
+"M6: Square Root + Replicate",32,11,10,21,0.96406848343267,0.946958237448227,0.3626159742197,0.131490344759302,2.76129723994534,76.8488921076051,56.3445133582088,6.97697327611011e-13

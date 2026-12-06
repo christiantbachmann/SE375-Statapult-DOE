@@ -1,0 +1,8 @@
+"Effect","Description","Contrast","Estimated_Effect","Sum_of_Squares"
+"A","Hook Position",-194,-12.125,1176.125
+"B","Stop Angle",-714,-44.625,15931.125
+"C","Arm Angle",208,13,1352
+"AB","Hook x Stop",124,7.75,480.5
+"AC","Hook x Arm",-34,-2.125,36.125
+"BC","Stop x Arm",-114,-7.125,406.125
+"ABC","Hook x Stop x Arm",88,5.5,242

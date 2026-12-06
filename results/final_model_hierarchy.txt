@@ -1,0 +1,1 @@
+The three-factor interaction is significant. All lower-order factorial terms are retained to preserve model hierarchy.

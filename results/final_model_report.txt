@@ -1,0 +1,29 @@
+SE375 DESIGN OF EXPERIMENTS PROJECT
+FINAL REGRESSION MODEL
+========================================
+
+Selected model: M6 - Square Root + Replicate
+
+Model equation:
+sqrt(Distance) = 7.63256 - 0.341443*A - 1.388444*B + 0.377634*C + 0.633917*Replicate2 + 0.280429*Replicate3 + 0.360689*Replicate4 + 0.176735*A:B - 0.02003*A:C - 0.149684*B:C + 0.152278*A:B:C
+
+Observations: 32
+Model parameters: 11
+R-squared (square root scale): 0.964068
+Adjusted R-squared: 0.946958
+Residual standard deviation (square root scale): 0.362616
+
+Shapiro-Wilk p-value: 0.773255
+Brown-Forsythe p-value: 0.31067
+
+Bias-adjusted cross-validation RMSE: 7.5299 inches
+Bias-adjusted cross-validation MAE: 5.9168 inches
+
+The three-factor interaction is significant. All lower-order factorial terms are retained to preserve model hierarchy.
+
+Prediction limitations:
+Replicate is modeled as a fixed effect. Predictions are conditional on observed replicate groups or averaged across them.
+Prediction intervals do not include uncertainty from an entirely new replicate group.
+Confidence intervals for replicate-averaged mean distances use a parametric bootstrap.
+Formal assumption tests provide supporting evidence but do not prove assumptions.
+Independence requires justification from the experimental design and actual run order.

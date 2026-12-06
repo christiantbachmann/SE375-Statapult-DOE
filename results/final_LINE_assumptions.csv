@@ -1,0 +1,5 @@
+"Assumption","Evidence","Conclusion"
+"Linearity / Mean Model Adequacy","Residuals versus fitted values","Requires visual review"
+"Independence","Experimental randomization, replicate adjustment, and actual run-order residual plot","Requires experimental justification"
+"Normality","Shapiro-Wilk p = 0.77325","Normality not rejected"
+"Equal Variance","Brown-Forsythe p = 0.31067","Equal variance not rejected"
